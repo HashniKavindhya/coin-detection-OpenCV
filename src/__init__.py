@@ -1,0 +1,1 @@
+"""Reusable OpenCV coin detector."""
